@@ -1,0 +1,5 @@
+pyserial>=3.5
+numpy>=1.24
+opencv-python>=4.8
+mediapipe>=0.10.14
+pyrealsense2>=2.55

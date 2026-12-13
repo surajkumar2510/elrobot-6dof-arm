@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+# machine-specific calibration and captures
+elrobot_limits.json
+joint_zero.json
+camera_settings.json
+hand_eye.json
+hand_eye_samples/
+hand_landmarker.task
